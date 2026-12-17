@@ -1,0 +1,8 @@
+{
+  "name": "Remix Raitha Sahayaka - Karnataka Farmer Assistant \u0026 Mandi Desk",
+  "description": "Comprehensive multilingual agricultural companion for Karnataka farmers: real-time APMC Mandi rates, Net Realisation Calculator, direct produce marketplace with 8-stage order tracking, 31-district weather advisories, smart irrigation, and government schemes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJORE_GEMINI_API"
+  ]
+}
